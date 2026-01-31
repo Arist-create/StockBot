@@ -1,0 +1,2 @@
+user_id,timestamp,ticker_symbol,investment_amount,selected_model,metric_name,metric_value,profit_amount
+1317668838,2026-01-31 18:38:09,AAPL,1000.0,LSTM,MAPE,2.1372,0.0
