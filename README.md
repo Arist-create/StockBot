@@ -100,7 +100,7 @@
 
    ```bash
    git clone <url>
-   cd stock_forecast_bot
+   cd StockBot
    ```
 
 2. **Создайте виртуальное окружение** (рекомендуется):
